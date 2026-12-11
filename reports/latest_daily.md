@@ -1,6 +1,6 @@
 # Trading 212 ISA Market Radar — Daily Report
 
-Generated: 2026-12-09
+Generated: 2026-12-11
 
 ## Executive summary
 
