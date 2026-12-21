@@ -1,69 +1,73 @@
 # Trading 212 ISA Market Radar — Daily Report
 
-Generated: 2026-12-18
+Generated: 2026-12-21
 
 ## Executive summary
 
-The strongest emerging cluster is **Clean energy**, with 1 tracked instrument(s) and an average emerging score of 0.53. The highest single-instrument emerging signal is **iShares Global Clean Energy UCITS ETF** (INRG.L), with a 1-month return of 2.9%.
+The strongest emerging cluster is **Nasdaq/technology**, with 1 tracked instrument(s) and an average emerging score of 0.55. The highest single-instrument emerging signal is **Invesco EQQQ Nasdaq-100 UCITS ETF** (EQQQ.L), with a 1-month return of 10.7%.
 
 ## Top emerging themes
 
 | theme             |   instruments |   avg_emerging |   avg_momentum |   top_1m_return |   new_60d_highs |
 |:------------------|--------------:|---------------:|---------------:|----------------:|----------------:|
-| Clean energy      |             1 |           0.53 |           0.53 |      0.0292398  |               0 |
-| Oil               |             1 |           0.42 |           0.55 |     -0.0107317  |               0 |
-| Semiconductors    |             2 |           0.4  |           0.58 |      0.035538   |               0 |
-| Nasdaq/technology |             1 |           0.31 |           0.63 |      0.0245589  |               0 |
-| US technology     |             1 |           0.3  |           0.38 |     -0.00568666 |               0 |
-| Japan             |             1 |           0.3  |           0.72 |      0.0313589  |               0 |
-| UK gilts          |             1 |           0.27 |           0.71 |      0.0236703  |               0 |
-| Gold              |             1 |           0.27 |           0.33 |      0.0114029  |               0 |
-| Broad commodities |             1 |           0.17 |           0.39 |     -0.0165956  |               0 |
-| US large cap      |             1 |           0.15 |           0.55 |      0.00465898 |               0 |
+| Nasdaq/technology |             1 |           0.55 |           0.66 |      0.107006   |               0 |
+| US technology     |             1 |           0.5  |           0.5  |      0.023031   |               0 |
+| Clean energy      |             1 |           0.48 |           0.48 |      0.0366472  |               0 |
+| US large cap      |             1 |           0.37 |           0.66 |      0.0306633  |               0 |
+| Oil               |             1 |           0.37 |           0.46 |     -0.00981439 |               0 |
+| Semiconductors    |             2 |           0.36 |           0.53 |      0.0379305  |               0 |
+| Defence           |             1 |           0.33 |           0.75 |      0.150481   |               1 |
+| Japan             |             1 |           0.29 |           0.68 |      0.0457907  |               0 |
+| Global equities   |             1 |           0.18 |           0.58 |      0.0299956  |               0 |
+| Gold              |             1 |           0.15 |           0.21 |      0.00935265 |               0 |
 
 ## Waking up: highest emerging scores
 
-| name                                                    | theme               | yahoo_ticker   | ret_short   | ret_month   |   rank_jump |   emerging_score | new_20d_high   | new_60d_high   | overextended   |
-|:--------------------------------------------------------|:--------------------|:---------------|:------------|:------------|------------:|-----------------:|:---------------|:---------------|:---------------|
-| iShares Global Clean Energy UCITS ETF                   | Clean energy        | INRG.L         | 3.2%        | 2.9%        |        0.58 |             0.53 | False          | False          | False          |
-| HSBC Nasdaq Global Semiconductor UCITS ETF              | Semiconductors      | CHIP.L         | 0.5%        | 3.6%        |        0.53 |             0.46 | False          | False          | False          |
-| WisdomTree WTI Crude Oil                                | Oil                 | CRUD.L         | 5.4%        | -1.1%       |        0.16 |             0.42 | False          | False          | False          |
-| VanEck Semiconductor UCITS ETF                          | Semiconductors      | SMGB.L         | 8.3%        | 2.4%        |        0    |             0.33 | False          | False          | False          |
-| Invesco EQQQ Nasdaq-100 UCITS ETF                       | Nasdaq/technology   | EQQQ.L         | 3.8%        | 2.5%        |       -0.11 |             0.31 | False          | False          | False          |
-| iShares S&P 500 Information Technology Sector UCITS ETF | US technology       | IITU.L         | 4.5%        | -0.6%       |        0    |             0.3  | False          | False          | False          |
-| iShares MSCI Japan UCITS ETF                            | Japan               | IJPN.L         | 2.1%        | 3.1%        |       -0.05 |             0.3  | False          | False          | False          |
-| iShares Core UK Gilts UCITS ETF                         | UK gilts            | IGLT.L         | 0.1%        | 2.4%        |        0.11 |             0.27 | False          | False          | False          |
-| iShares Physical Gold ETC                               | Gold                | SGLN.L         | -1.0%       | 1.1%        |        0.42 |             0.27 | False          | False          | False          |
-| Invesco Bloomberg Commodity UCITS ETF                   | Broad commodities   | CMOD.L         | 0.9%        | -1.7%       |        0    |             0.17 | False          | False          | False          |
-| Vanguard S&P 500 UCITS ETF                              | US large cap        | VUSA.L         | 1.5%        | 0.5%        |       -0.26 |             0.15 | False          | False          | False          |
-| iShares Treasury Bond 1-3yr UCITS ETF                   | Short US treasuries | IBTG.L         | -0.1%       | 0.4%        |       -0.16 |             0.14 | False          | False          | False          |
-| Vanguard FTSE All-World UCITS ETF                       | Global equities     | VWRP.L         | 1.2%        | 1.0%        |       -0.32 |             0.11 | False          | False          | False          |
-| Global X Copper Miners UCITS ETF                        | Copper miners       | COPA.L         | -0.2%       | -4.7%       |        0    |             0.09 | False          | False          | False          |
-| SPDR S&P UK Dividend Aristocrats UCITS ETF              | UK dividend         | UKDV.L         | -0.7%       | 0.8%        |       -0.16 |             0.04 | False          | False          | False          |
+| name                                                    | theme             | yahoo_ticker   | ret_short   | ret_month   |   rank_jump |   emerging_score | new_20d_high   | new_60d_high   | overextended   |
+|:--------------------------------------------------------|:------------------|:---------------|:------------|:------------|------------:|-----------------:|:---------------|:---------------|:---------------|
+| Invesco EQQQ Nasdaq-100 UCITS ETF                       | Nasdaq/technology | EQQQ.L         | 5.8%        | 10.7%       |        0.4  |             0.55 | False          | False          | False          |
+| iShares S&P 500 Information Technology Sector UCITS ETF | US technology     | IITU.L         | 7.6%        | 2.3%        |        0.15 |             0.5  | True           | False          | False          |
+| iShares Global Clean Energy UCITS ETF                   | Clean energy      | INRG.L         | 3.9%        | 3.7%        |        0.5  |             0.48 | False          | False          | False          |
+| HSBC Nasdaq Global Semiconductor UCITS ETF              | Semiconductors    | CHIP.L         | 0.8%        | 3.8%        |        0.4  |             0.38 | False          | False          | False          |
+| Vanguard S&P 500 UCITS ETF                              | US large cap      | VUSA.L         | 4.2%        | 3.1%        |       -0.05 |             0.37 | True           | False          | False          |
+| WisdomTree WTI Crude Oil                                | Oil               | CRUD.L         | 5.5%        | -1.0%       |        0.1  |             0.37 | False          | False          | False          |
+| VanEck Semiconductor UCITS ETF                          | Semiconductors    | SMGB.L         | 9.0%        | 3.1%        |       -0.05 |             0.34 | False          | False          | False          |
+| VanEck Defense UCITS ETF                                | Defence           | DFNS.L         | 2.6%        | 15.0%       |        0    |             0.33 | True           | True           | False          |
+| iShares MSCI Japan UCITS ETF                            | Japan             | IJPN.L         | 3.5%        | 4.6%        |       -0.05 |             0.29 | False          | False          | False          |
+| Vanguard FTSE All-World UCITS ETF                       | Global equities   | VWRP.L         | 3.2%        | 3.0%        |       -0.25 |             0.18 | False          | False          | False          |
+| iShares Physical Gold ETC                               | Gold              | SGLN.L         | -1.2%       | 0.9%        |        0.2  |             0.15 | False          | False          | False          |
+| iShares Core UK Gilts UCITS ETF                         | UK gilts          | IGLT.L         | 0.1%        | 2.4%        |       -0.1  |             0.13 | False          | False          | False          |
+| iShares S&P 500 Energy Sector UCITS ETF                 | US energy         | IUES.L         | 2.9%        | -1.0%       |       -0.2  |             0.12 | False          | False          | False          |
+| SPDR S&P UK Dividend Aristocrats UCITS ETF              | UK dividend       | UKDV.L         | 0.4%        | 1.8%        |       -0.25 |             0.11 | False          | False          | False          |
+| Invesco Bloomberg Commodity UCITS ETF                   | Broad commodities | CMOD.L         | 1.1%        | -1.5%       |       -0.1  |             0.1  | False          | False          | False          |
 
 ## Strongest momentum instruments
 
 | name                                                    | theme               | yahoo_ticker   | ret_short   | ret_month   | ret_quarter   | ret_year   |   momentum_score | vol_20d   |
 |:--------------------------------------------------------|:--------------------|:---------------|:------------|:------------|:--------------|:-----------|-----------------:|:----------|
-| iShares MSCI Japan UCITS ETF                            | Japan               | IJPN.L         | 2.1%        | 3.1%        | -6.2%         | 14.4%      |             0.72 | 23.6%     |
-| iShares Core UK Gilts UCITS ETF                         | UK gilts            | IGLT.L         | 0.1%        | 2.4%        | 2.7%          | 1.8%       |             0.71 | 4.5%      |
-| Invesco EQQQ Nasdaq-100 UCITS ETF                       | Nasdaq/technology   | EQQQ.L         | 3.8%        | 2.5%        | -7.4%         | 13.2%      |             0.63 | 39.3%     |
-| SPDR S&P UK Dividend Aristocrats UCITS ETF              | UK dividend         | UKDV.L         | -0.7%       | 0.8%        | 1.9%          | 16.2%      |             0.61 | 9.3%      |
-| HSBC Nasdaq Global Semiconductor UCITS ETF              | Semiconductors      | CHIP.L         | 0.5%        | 3.6%        | -11.3%        | -8.9%      |             0.6  | 24.7%     |
-| iShares Core FTSE 100 UCITS ETF                         | UK large cap        | ISF.L          | -2.1%       | 1.2%        | -0.8%         | 7.2%       |             0.56 | 13.4%     |
-| VanEck Semiconductor UCITS ETF                          | Semiconductors      | SMGB.L         | 8.3%        | 2.4%        | -20.1%        | 52.6%      |             0.56 | 82.7%     |
-| Vanguard FTSE All-World UCITS ETF                       | Global equities     | VWRP.L         | 1.2%        | 1.0%        | -4.6%         | 10.9%      |             0.56 | 24.6%     |
-| Vanguard S&P 500 UCITS ETF                              | US large cap        | VUSA.L         | 1.5%        | 0.5%        | -3.6%         | 11.0%      |             0.55 | 25.3%     |
-| WisdomTree WTI Crude Oil                                | Oil                 | CRUD.L         | 5.4%        | -1.1%       | -3.7%         | 85.8%      |             0.55 | 35.0%     |
-| iShares Treasury Bond 1-3yr UCITS ETF                   | Short US treasuries | IBTG.L         | -0.1%       | 0.4%        | 1.0%          | 1.7%       |             0.54 | 1.7%      |
-| iShares Global Clean Energy UCITS ETF                   | Clean energy        | INRG.L         | 3.2%        | 2.9%        | -14.0%        | -5.6%      |             0.53 | 32.9%     |
-| Invesco Bloomberg Commodity UCITS ETF                   | Broad commodities   | CMOD.L         | 0.9%        | -1.7%       | -11.7%        | 20.3%      |             0.39 | 15.6%     |
-| iShares S&P 500 Information Technology Sector UCITS ETF | US technology       | IITU.L         | 4.5%        | -0.6%       | -13.1%        | 14.0%      |             0.38 | 48.9%     |
-| iShares S&P 500 Financials Sector UCITS ETF             | US financials       | IUFS.L         | -0.9%       | -2.7%       | -0.4%         | 0.3%       |             0.38 | 19.0%     |
+| VanEck Defense UCITS ETF                                | Defence             | DFNS.L         | 2.6%        | 15.0%       | 2.0%          | 1.0%       |             0.75 | 31.3%     |
+| iShares MSCI Japan UCITS ETF                            | Japan               | IJPN.L         | 3.5%        | 4.6%        | -4.9%         | 16.0%      |             0.68 | 23.9%     |
+| Invesco EQQQ Nasdaq-100 UCITS ETF                       | Nasdaq/technology   | EQQQ.L         | 5.8%        | 10.7%       | -5.6%         | 14.6%      |             0.66 | 133.3%    |
+| Vanguard S&P 500 UCITS ETF                              | US large cap        | VUSA.L         | 4.2%        | 3.1%        | -1.1%         | 13.9%      |             0.66 | 26.9%     |
+| SPDR S&P UK Dividend Aristocrats UCITS ETF              | UK dividend         | UKDV.L         | 0.4%        | 1.8%        | 3.0%          | 17.4%      |             0.63 | 9.9%      |
+| iShares Core UK Gilts UCITS ETF                         | UK gilts            | IGLT.L         | 0.1%        | 2.4%        | 2.7%          | 1.8%       |             0.59 | 4.5%      |
+| Vanguard FTSE All-World UCITS ETF                       | Global equities     | VWRP.L         | 3.2%        | 3.0%        | -2.7%         | 13.1%      |             0.58 | 25.2%     |
+| VanEck Semiconductor UCITS ETF                          | Semiconductors      | SMGB.L         | 9.0%        | 3.1%        | -19.5%        | 53.6%      |             0.55 | 82.5%     |
+| iShares Core FTSE 100 UCITS ETF                         | UK large cap        | ISF.L          | -0.8%       | 2.4%        | 0.4%          | 8.6%       |             0.53 | 14.3%     |
+| HSBC Nasdaq Global Semiconductor UCITS ETF              | Semiconductors      | CHIP.L         | 0.8%        | 3.8%        | -11.1%        | -8.7%      |             0.51 | 24.7%     |
+| iShares S&P 500 Information Technology Sector UCITS ETF | US technology       | IITU.L         | 7.6%        | 2.3%        | -10.6%        | 17.3%      |             0.5  | 49.6%     |
+| iShares Global Clean Energy UCITS ETF                   | Clean energy        | INRG.L         | 3.9%        | 3.7%        | -13.4%        | -5.0%      |             0.48 | 32.5%     |
+| iShares S&P 500 Energy Sector UCITS ETF                 | US energy           | IUES.L         | 2.9%        | -1.0%       | -2.5%         | 40.1%      |             0.47 | 30.1%     |
+| iShares Treasury Bond 1-3yr UCITS ETF                   | Short US treasuries | IBTG.L         | -0.1%       | 0.3%        | 1.0%          | 1.7%       |             0.47 | 1.7%      |
+| WisdomTree WTI Crude Oil                                | Oil                 | CRUD.L         | 5.5%        | -1.0%       | -3.6%         | 86.0%      |             0.46 | 35.0%     |
 
 ## New highs
 
-No rows available.
+| name                                                    | theme         | yahoo_ticker   | ret_month   | new_20d_high   | new_60d_high   | new_252d_high   | pct_above_ma_50   |
+|:--------------------------------------------------------|:--------------|:---------------|:------------|:---------------|:---------------|:----------------|:------------------|
+| VanEck Defense UCITS ETF                                | Defence       | DFNS.L         | 15.0%       | True           | True           | False           | 7.9%              |
+| Vanguard S&P 500 UCITS ETF                              | US large cap  | VUSA.L         | 3.1%        | True           | False          | False           | 1.7%              |
+| iShares S&P 500 Information Technology Sector UCITS ETF | US technology | IITU.L         | 2.3%        | True           | False          | False           | 0.0%              |
 
 ## Important caveat
 
